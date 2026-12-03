@@ -7,13 +7,13 @@ Use it to practice publishing a narrative before you build a full one.
 ## What's in this repository
 
 ```
-sample-narrative/
+flu-narrative-h1n1/
 ├── README.md               ← this file
 └── narratives/
-    └── h1n1-sample.md      ← the narrative itself
+    └── flu-narrative-h1n1_h1n1-sample.md   ← the narrative itself
 ```
 
-The narrative file **must** be inside a folder named `narratives`, or Nextstrain will not find it.
+The narrative file **must** be inside a folder named `narratives`, and its name must start with the repository name and an underscore (`<repo-name>_<narrative-name>.md`), or Nextstrain will not find it.
 
 ## The slides
 
@@ -29,16 +29,13 @@ The narrative file **must** be inside a folder named `narratives`, or Nextstrain
 Once this repository is public on GitHub, the narrative is live at:
 
 ```
-https://nextstrain.org/community/narratives/<your-GitHub-username>/<this-repo-name>/h1n1-sample
+https://nextstrain.org/community/narratives/annacv28/flu-narrative-h1n1/h1n1-sample
 ```
-
-For example, if your username is `annacv28` and the repo is called `sample-narrative`:
-`https://nextstrain.org/community/narratives/annacv28/sample-narrative/h1n1-sample`
 
 ## If the link doesn't work
 
 - **The address shows `%40`:** rename the repository's branch from `main` to `master`.
-- **"Narrative not found":** check that the file is inside the `narratives` folder and that the repository is **public**.
+- **"Narrative not found" / no available dataset:** check that the file is inside the `narratives` folder, that its name starts with `flu-narrative-h1n1_`, and that the repository is **public**.
 - **A slide shows the wrong view:** set up the view on nextstrain.org, then copy the web address into the slide heading.
 
 ## Data credit
